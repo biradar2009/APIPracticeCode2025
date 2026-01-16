@@ -1,0 +1,8 @@
+ 
+
+{
+    "name": "Tenali 222",
+    "gender": "male",
+    "email": "{{ email}}",
+    "status": "active"
+}
